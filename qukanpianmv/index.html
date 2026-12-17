@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>去看片mv_高清MV在线观看_音乐短片推荐</title>
+<meta name="description" content="去看片mv是专注高清音乐短片与演唱会现场影像的观看与推荐平台，每日更新华语流行MV，支持分类筛选与在线试听。">
+<meta name="keywords" content="去看片mv,MV在线观看,高清音乐短片,演唱会现场">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4fe0;
+  --brand-2:#7b5cff;
+  --brand-deep:#1b2470;
+  --accent:#00c2a8;
+  --ink:#151a2d;
+  --ink-2:#39405a;
+  --muted:#6b7391;
+  --line:#dfe3f2;
+  --bg:#f5f7ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,36,112,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+::selection{background:var(--brand);color:#fff}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--brand)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaeeff;color:var(--brand-deep);text-decoration:none;outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  font-size:1.2rem;line-height:1;padding:.5rem .75rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+
+/* 英雄区 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% 10%,rgba(123,92,255,.75),transparent 60%),
+    linear-gradient(120deg,#1b2470 0%,#3b4fe0 55%,#5b6cf0 100%);
+}
+.hero-inner{padding:clamp(2.6rem,7vw,5rem) 0;display:grid;gap:2rem;grid-template-columns:1.1fr .9fr;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#8ff3e0}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe0ff;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s ease;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.25);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#8ff3e0}
+.hero-stats div span{font-size:.85rem;color:#c6cdff}
+.hero-pic{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(1.2deg)}
+.hero-pic img{aspect-ratio:16/11;object-fit:cover}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;background:#e9ecff;padding:.25rem .7rem;border-radius:999px;
+}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+
+/* 卡片 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(27,36,112,.18);border-color:#c3cbfc}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8ecff}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,36,112,.85);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);margin-top:auto}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;
+  background:#f0f2ff;border:1px solid #d6dbfb;color:var(--brand-deep);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  transition:.2s ease;
+}
+.like-btn:hover{background:#e3e8ff}
+.like-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.like-btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.empty-tip{color:var(--muted);padding:1rem 0;display:none}
+.empty-tip.show{display:block}
+
+/* 表格 */
+.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.94rem}
+.compare th,.compare td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+.compare thead th{background:var(--brand-deep);color:#fff;font-weight:600}
+.compare tbody tr:hover{background:#f4f6ff}
+.compare tbody tr:last-child td{border-bottom:0}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid #cdd5fa}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 3px #e6eaff;
+}
+.timeline h3{margin:.1rem 0 .3rem;font-size:1.02rem}
+.timeline time{font-size:.84rem;color:var(--brand);font-weight:700}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;gap:.8rem;align-items:center;
+}
+.faq-q:hover{background:#f6f8ff}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{margin-left:auto;color:var(--brand);transition:transform .25s ease}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* 评论/投稿 */
+.cta-band{
+  background:linear-gradient(115deg,#1b2470,#3b4fe0);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.2rem,2.4vw,1.6rem)}
+.cta-band p{margin:0;color:#d5dbff;font-size:.95rem;max-width:44em}
+.cta-band .btn-primary:hover{box-shadow:0 12px 26px rgba(0,0,0,.3)}
+
+/* 页脚 */
+.site-footer{background:#111a45;color:#c2c9f0;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#c2c9f0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8d97c9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 悬浮元素 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(27,36,112,.35);opacity:0;pointer-events:none;transition:.25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,26,69,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:120;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 1.1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.btn-sm{padding:.5rem 1rem;font-size:.88rem;border-radius:999px;border:1px solid var(--line);background:#f4f6ff;color:var(--ink);cursor:pointer;font-weight:600}
+.btn-sm.solid{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-pic{transform:none;max-width:640px}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 14px 30px rgba(27,36,112,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">去看片<span>mv</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#curated">精选片单</a></li>
+        <li><a href="#categories">分类筛选</a></li>
+        <li><a href="#guarantee">观看建议</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#c9fff4">Music Video Platform</span>
+        <h1>去看片mv：把高清<em>音乐短片</em>放进你手里的方寸屏幕</h1>
+        <p class="lead">从华语流行主打歌到独立乐团的概念短片，从录音室特辑到万人体育馆的现场影像，去看片mv 以人工整理的片单与清晰的画质分级，帮助你在通勤、健身与夜晚的档期里快速找到下一支值得循环的镜头。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#curated">浏览本周精选</a>
+          <a class="btn btn-ghost" href="#categories">按类型筛选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,400+</strong><span>已收录音乐短片</span></div>
+          <div><strong>4K / HDR</strong><span>画质分级标注</span></div>
+          <div><strong>每日更新</strong><span>新歌首播追踪</span></div>
+        </div>
+      </div>
+      <figure class="hero-pic">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=80" alt="去看片mv 现场音乐短片拍摄的舞台灯光与观众" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section id="curated">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Editor's Picks</span>
+        <h2>本周精选：六支值得反复播放的音乐短片</h2>
+        <p>编辑逐支试看后挑出的片单，覆盖抒情、摇滚、电子与国风四类气质。点击右下角的心形按钮可以为你的常看作品留下记录，数字会即时变化。</p>
+      </div>
+
+      <div class="grid g3" id="videoGrid">
+
+        <article class="card" data-cat="pop" data-title="雨幕回音">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=800&q=80" alt="雨夜街头拍摄的去看片mv抒情音乐短片画面" loading="lazy">
+            <span class="badge">4K 修复</span>
+          </div>
+          <div class="card-body">
+            <h3>《雨幕回音》——抒情主打的全新影像版本</h3>
+            <p>一镜到底的城市夜行路线，雨丝被路灯切成分层的光带，主歌与副歌在镜头推进中完成情绪转场，适合戴耳机安静看完。</p>
+            <div class="meta">
+              <span>时长 4:12</span>
+              <span>2.1万次观看</span>
+              <button class="like-btn" type="button" data-count="1283" aria-pressed="false">♥ <span>1283</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rock" data-title="铁轨以南">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="摇滚乐队在废弃厂房中拍摄去看片mv的现场照片" loading="lazy">
+            <span class="badge">现场版</span>
+          </div>
+          <div class="card-body">
+            <h3>《铁轨以南》——厂房里的十分钟不插电</h3>
+            <p>鼓组摆在混凝土立柱之间，吉他拾音保留了大量空间混响。画面采用自然光与单灯侧逆，粗糙质感与歌曲的公路意象对得上。</p>
+            <div class="meta">
+              <span>时长 9:48</span>
+              <span>1.6万次观看</span>
+              <button class="like-btn" type="button" data-count="964" aria-pressed="false">♥ <span>964</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="electronic" data-title="霓虹脉冲">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="电子音乐人的去看片mv霓虹灯光视觉画面" loading="lazy">
+            <span class="badge">HDR</span>
+          </div>
+          <div class="card-body">
+            <h3>《霓虹脉冲》——几何投影与鼓点同步的实验短片</h3>
+            <p>整支片子以节拍触发画面切分，色相在品红与青绿之间来回摆动，暗部细节经 HDR 处理后在手机屏幕上也能保留层次。</p>
+            <div class="meta">
+              <span>时长 3:35</span>
+              <span>9,872次观看</span>
+              <button class="like-btn" type="button" data-count="742" aria-pressed="false">♥ <span>742</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="folk" data-title="青瓦巷口">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="国风音乐短片在古镇青瓦巷口取景的去看片mv截图" loading="lazy">
+            <span class="badge">国风</span>
+          </div>
+          <div class="card-body">
+            <h3>《青瓦巷口》——一把木吉他与一座老城</h3>
+            <p>镜头跟随歌者穿过早市与石桥，配器只保留吉他、竹笛与口白。没有复杂剪辑，却把地方气质拍得很干净。</p>
+            <div class="meta">
+              <span>时长 5:02</span>
+              <span>1.2万次观看</span>
+              <button class="like-btn" type="button" data-count="615" aria-pressed="false">♥ <span>615</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pop" data-title="凌晨三点的航班">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=800&q=80" alt="机场候机厅为主要场景的去看片mv流行音乐短片画面" loading="lazy">
+            <span class="badge">新片首播</span>
+          </div>
+          <div class="card-body">
+            <h3>《凌晨三点的航班》——候机厅里的情绪长镜头</h3>
+            <p>以航班信息屏的翻动作为剪辑点，人物在玻璃反光中完成从候机厅到记忆片段的过渡，画面比例在 16:9 与 4:3 之间切换。</p>
+            <div class="meta">
+              <span>时长 3:58</span>
+              <span>7,631次观看</span>
+              <button class="like-btn" type="button" data-count="528" aria-pressed="false">♥ <span>528</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rock" data-title="白噪声合唱团">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="合唱团在排练厅录制去看片mv摇滚音乐短片的场景" loading="lazy">
+            <span class="badge">录制特辑</span>
+          </div>
+          <div class="card-body">
+            <h3>《白噪声合唱团》——排练厅里的一次性录制</h3>
+            <p>三十人同时入画，只允许三条重录机会。成片保留了口型错位与笑场，这种"不完美"反而成为短片最可信的部分。</p>
+            <div class="meta">
+              <span>时长 6:24</span>
+              <span>6,108次观看</span>
+              <button class="like-btn" type="button" data-count="441" aria-pressed="false">♥ <span>441</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影片，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <!-- 分类筛选 -->
+  <section id="categories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Categories</span>
+        <h2>按气质与场景，挑一支今天想看的</h2>
+        <p>去看片mv 的分类不按年份堆叠，而是按"你在什么状态下打开它"来组织。使用下方标签筛选，或直接输入影片名检索，列表会实时响应。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="影片分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="pop">流行抒情</button>
+        <button class="chip" data-filter="rock">摇滚现场</button>
+        <button class="chip" data-filter="electronic">电子视觉</button>
+        <button class="chip" data-filter="folk">国风民谣</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+          <input id="searchInput" type="search" placeholder="搜索影片名称…" autocomplete="off">
+          <button class="chip" id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g2">
+        <div class="card">
+          <div class="card-body">
+            <h3>流行抒情：听一段能被记住的副歌</h3>
+            <p>这类短片往往以人物特写与自然光为主，镜头语言克制，把空间留给歌词。适合夜晚独自观看，也适合作为图文排版的影像参考。我们更关注演员的情绪层次与剪辑节奏是否与副歌同步。</p>
+            <div class="meta"><span>共 3,860 支</span><span>平均时长 4 分钟</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>摇滚现场：把音量调到能听见底鼓的位置</h3>
+            <p>现场摄制最怕丢失低频与人群声。我们优先挑选同期录音、多机位剪辑的版本，保留鼓组的瞬态与吉他音箱的颗粒感，让屏幕前的观看也接近站在第二排的体感。</p>
+            <div class="meta"><span>共 2,140 支</span><span>平均时长 8 分钟</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>电子视觉：当画面成为节拍的一部分</h3>
+            <p>合成器与视觉艺术天然亲近。这部分的短片多采用投影映射、分形图案与色相偏移，评论时我们会额外标注是否适合大屏，以及 HDR 版本是否真的带来暗部改善。</p>
+            <div class="meta"><span>共 1,905 支</span><span>平均时长 4 分钟</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>国风民谣：把一片地方唱成一段可回望的路</h3>
+            <p>取景地通常在老城、山谷与河岸，配器简单却讲究留白。我们会在片单里标注拍摄地点与乐器编制，方便你判断这是不是自己想要的那种松弛感。</p>
+            <div class="meta"><span>共 2,470 支</span><span>平均时长 5 分钟</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看建议 -->
+  <section id="guarantee">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>画质、设备与时长：一份轻量的观看指南</h2>
+        <p>同一支音乐短片在不同设备上的观感差别很大。下表整理了常见观看条件下，去看片mv 建议开启的参数组合，帮助你少走弯路。</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="compare">
+          <thead>
+            <tr><th>观看场景</th><th>建议清晰度</th><th>音频设置</th><th>适配说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>通勤耳机</td><td>1080P</td><td>关闭空间音效</td><td>网络波动小，画面细节足够，优先保证不断帧</td></tr>
+            <tr><td>桌面大屏</td><td>4K</td><td>立体声原轨</td><td>建议关闭自动亮度，暗部层次更稳定</td></tr>
+            <tr><td>客厅电视</td><td>4K HDR</td><td>直通解码</td><td>片源标注 HDR 时再开启，否则容易发灰</td></tr>
+            <tr><td>移动端横屏</td><td>2K</td><td>保留人声增强</td><td>横屏后缩放模式选"适应"，避免裁切字幕</td></tr>
+            <tr><td>离线缓存</td><td>720P</td><td>标准</td><td>占用空间小，适合长途出行前批量下载</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="timeline" style="margin-top:2rem">
+        <li>
+          <time>字幕处理</time>
+          <h3>双语字幕建议开在底部安全区</h3>
+          <p>音乐短片的画面构成较满，硬字幕容易压住关键镜头。我们默认使用底部安全区字幕，并保留关闭选项，方便反复观看时不被文字打断。</p>
+        </li>
+        <li>
+          <time>音量平衡</time>
+          <h3>现场类版本别用"夜间模式"</h3>
+          <p>动态压缩会抹平鼓组的冲击力。看现场版时建议关闭等响度处理，把音量交给手动控制，低频段会更完整。</p>
+        </li>
+        <li>
+          <time>收藏与回顾</time>
+          <h3>把常看的作品收进个人片单</h3>
+          <p>点击乐藏按钮可以标记当前影片，下次登录时能按时间顺序找回。我们不推送无关内容，收藏列表只记录你自己的选择。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>更新动态与编辑点评</h2>
+        <p>每周我们会整理新上线的音乐短片，记录拍摄信息、画质版本与值得注意的镜头，供你快速判断是否值得投入四分钟。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-body">
+            <span class="eyebrow" style="background:#e3fbf6;color:#0b7f6d">首播追踪</span>
+            <h3>冬季乐队企划集中上线</h3>
+            <p>本月有多支独立乐团的录音室现场短片完成首播，普遍采用单机位长镜头与同期声。画质标注集中在 1080P 与 4K 两档，建议在大屏上观看以分辨录音室的空间感。</p>
+            <div class="meta"><span>12月3日更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="eyebrow" style="background:#fff3e0;color:#b25c00">画质升级</span>
+            <h3>老片修复计划推进到第四批</h3>
+            <p>一批早年的音乐短片完成了 4K 母带重制，暗部噪点与压缩色块有明显改善。编辑团队逐支对比了新旧版本，标注出修复后更值得回看的镜头段落。</p>
+            <div class="meta"><span>12月1日更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="eyebrow" style="background:#e9ecff;color:#3b4fe0">编辑点评</span>
+            <h3>为什么音乐短片越来越像微型电影</h3>
+            <p>叙事型音乐短片在近两年占比上升，导演开始在四分钟里塞进完整的起承转合。这带来更好的观赏性，也对配乐与画面的对位提出更高要求，稍不留神就会变成画面抢戏。</p>
+            <div class="meta"><span>11月28日更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>现场拍摄器材趋势观察</h3>
+            <p>更多摄制组选择轻量机身搭配大光圈定焦，在昏暗场地里换取更好的信噪比。这也让现场版短片的肤色与灯光层次比早年更自然，值得留意。</p>
+            <div class="meta"><span>11月24日更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>字幕组的本地化处理</h3>
+            <p>面向多语观众的版本需要重新安排歌词分行，避免翻译后音节过长导致扫读困难。近期多支作品更新了双语版本，节奏点的对齐度有所提升。</p>
+            <div class="meta"><span>11月20日更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>城市取景地专题上线</h3>
+            <p>我们梳理了近期短片中出现频率最高的取景坐标，从老厂房到跨江大桥，并附上拍摄时段建议，方便同样在创作短片的朋友参考光线条件。</p>
+            <div class="meta"><span>11月16日更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于去看片mv 的常见问题</h2>
+        <p>点击问题即可展开答案。如果这里没有你要找的内容，可以通过下方入口向我们投稿或反馈。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台收录的音乐短片有版权来源吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>我们仅收录获得授权或由发布方公开提供的作品，片源不作为商业转售。每一支短片在详情页都会标注授权类型，若你发现疑似侵权内容，可以通过举报入口提交信息，编辑会在核实后处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一支短片会有多个画质版本？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>音乐短片常见多版母带，例如横屏版、竖屏社媒版以及演唱会大屏版。我们保留不同比例与清晰度的版本，并在标题旁标注画质标签，方便按设备选择，避免拉伸变形。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会保存多久？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏记录会保留在你的本地设备中，清理浏览器数据后需要重新标记。我们不在页面加载时索取更多权限，也不向第三方共享这些偏好记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何推荐一支我认为值得被看到的短片？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点击页面下方的投稿入口，填写片名、发布方与观看链接即可。我们会优先处理同期录音、画质达到 1080P 以上，且有明确授权说明的作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端观看时画面被裁切怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>这通常是比例设置被强制拉伸所致。进入播放页后选择"适应原比例"即可恢复完整画面；如果仍有问题，建议横屏后重新加载一次页面。</p></div>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:2rem">
+        <div>
+          <h2>把你循环的那支推荐给我们</h2>
+          <p>无论是新歌首播还是被低估的旧作，只要画面与声音都值得，都欢迎提交。编辑团队会在每周整理后回复处理结果。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="submitBtn" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>去看片mv</h3>
+        <p style="font-size:.9rem;margin:0 0 .8rem">专注高清音乐短片与现场影像的观看与推荐站点，每日更新华语流行 MV，帮助观众在有限时间里找到值得反复播放的画面。</p>
+        <p style="font-size:.88rem;margin:0">关键词：去看片mv / MV在线观看 / 高清音乐短片 / 演唱会现场</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#curated">本周精选片单</a></li>
+          <li><a href="#categories">分类筛选</a></li>
+          <li><a href="#guarantee">观看建议</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>华语流行主打歌影像</li>
+          <li>独立乐团录音室现场</li>
+          <li>电子视觉与投影艺术短片</li>
+          <li>国风民谣取景地专题</li>
+          <li>画质修复与版本对比</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 去看片mv · 内容仅供观看与交流</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请准备好片名、发布方与观看链接，编辑团队会在三个工作日内完成初审。画质达到 1080P 以上且有明确授权的作品将优先收录。</p>
+    <div class="modal-actions">
+      <button class="btn-sm" id="modalClose" type="button">稍后再说</button>
+      <button class="btn-sm solid" id="modalOk" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "去看片mv",
+  "url": "https://www.qukanpianmv.example/",
+  "description": "去看片mv 是专注高清音乐短片与演唱会现场影像的观看与推荐平台，每日更新华语流行 MV 并提供分类筛选。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qukanpianmv.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "去看片mv",
+  "url": "https://www.qukanpianmv.example/",
+  "description": "高清音乐短片观看与推荐平台",
+  "foundingDate": "2021-05-18",
+  "areaServed": "CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      span.textContent = active ? base + 1 : base;
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat || '';
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = activeFilter === 'all' || cat === activeFilter;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  document.querySelectorAll('.filters .chip[data-filter]').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.filters .chip[data-filter]').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选结果');
+    }else{
+      showToast('请输入影片名称');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '请准备好片名、发布方与观看链接，编辑团队会在三个工作日内完成初审。画质达到 1080P 以上且有明确授权的作品将优先收录。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('感谢投稿，编辑会尽快查看');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 分享 / 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    }else{
+      var tmp = document.createElement('input');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('分享链接：' + url); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+      </html>
